@@ -1,0 +1,2627 @@
+
+.app {
+  min-height: 100vh;
+  color: var(--text-main);
+}
+
+.topbar {
+    position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 18px 6%;
+  border-bottom: 1px solid var(--border);
+  background: rgba(11, 16, 32, 0.88);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-size: 21px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.brand-mark {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 11px;
+  background: var(--accent);
+  color: white;
+}
+
+.brand-dot {
+  color: var(--accent);
+}
+
+.navigation {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.nav-link,
+.back-link {
+  padding: 10px 14px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 13px;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  border-color: var(--border);
+  background: var(--bg-card);
+  color: white;
+}
+
+.offline-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--success);
+}
+
+.hero,
+.page-width {
+  width: min(1120px, 88%);
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  align-items: center;
+  gap: 60px;
+  min-height: 570px;
+  padding-top: 55px;
+  padding-bottom: 55px;
+}
+
+.hero-copy {
+  max-width: 570px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 20px;
+  color: #ff8790;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0 0 22px;
+  font-size: clamp(40px, 5.5vw, 66px);
+  line-height: 1.05;
+  letter-spacing: -3px;
+}
+
+.hero h1 span {
+  color: var(--accent);
+}
+
+.hero-description,
+.section-description {
+  max-width: 510px;
+  color: var(--text-muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 28px;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 45px;
+  padding: 0 20px;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.button-primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: white;
+}
+
+.button-primary:hover {
+  border-color: var(--accent-hover);
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+.button-secondary {
+  background: var(--bg-card);
+  color: white;
+}
+
+.button-secondary:hover {
+  background: var(--bg-card-hover);
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 42px;
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.stat strong {
+  font-size: 23px;
+}
+
+.stat span {
+  color: var(--text-muted);
+  font-size: 11px;
+}
+
+.hero-visual {
+  position: relative;
+  display: grid;
+  min-height: 370px;
+  place-items: center;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 24px;
+  background:
+    radial-gradient(circle at center, #27385e 0%, #151d31 48%, #101729 100%);
+}
+
+.world-globe {
+  display: grid;
+  width: 220px;
+  height: 220px;
+  place-items: center;
+  border: 1px solid #60749d;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 35% 30%, #415780, #1c2b49 60%, #11182a);
+  box-shadow: 0 0 80px #f0445220;
+  font-size: 90px;
+}
+
+
+
+.note-top {
+  top: 40px;
+  right: 20px;
+}
+
+.note-bottom {
+  bottom: 35px;
+  left: 20px;
+}
+
+.note-icon {
+  font-size: 22px;
+}
+
+.content-page {
+  width: min(1000px, 88%);
+  margin: 0 auto;
+  padding: 38px 0 70px;
+}
+
+.back-link {
+  display: inline-flex;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.back-link:hover {
+  color: white;
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: clamp(28px, 4vw, 40px);
+  letter-spacing: -1.5px;
+}
+
+.setup-section {
+  margin-top: 32px;
+  padding: 24px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: #11192b;
+}
+
+.setup-section h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.difficulty-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.difficulty-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 19px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--bg-card);
+  color: white;
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.difficulty-card:hover {
+  border-color: #7383a1;
+  background: var(--bg-card-hover);
+}
+
+.difficulty-active {
+  border-color: var(--accent);
+  background: #301c2a;
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.difficulty-symbol {
+  font-size: 23px;
+}
+
+.difficulty-card strong {
+  font-size: 14px;
+}
+
+.difficulty-card p {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.check-mark {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: var(--accent);
+}
+
+.helper-text {
+  margin-top: 14px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.country-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 28px 0 16px;
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.country-card {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  padding: 17px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: var(--bg-card);
+  color: rgb(188, 182, 253);
+  text-align: left;
+  transition: 0.2s ease;
+}
+
+.country-card:hover {
+  border-color: #64769b;
+  background: #1d2942;
+  transform: translateY(-2px);
+}
+
+.country-selected {
+  border-color: var(--accent);
+  background: #301c2a;
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.country-flag {
+  display: grid;
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: #202b42;
+  font-size: 28px;
+}
+
+.country-name {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.country-soldiers {
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+.selected-badge {
+  margin-left: auto;
+  color: #ff8790;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.setup-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+}
+
+.selection-summary {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.war-room {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.panel {
+  padding: 23px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--bg-card);
+}
+
+.panel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.panel-heading h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.mode-chip {
+  padding: 6px 10px;
+  border: 1px solid #345d4d;
+  border-radius: 20px;
+  background: #17382f;
+  color: #69e2b0;
+  font-size: 10px;
+  font-weight: 700;
+}
+
+.map-placeholder {
+  display: grid;
+  min-height: 250px;
+  place-items: center;
+  border: 1px dashed #3c4b68;
+  border-radius: 12px;
+  background:
+    radial-gradient(ellipse at center, #263859, #151d31 70%);
+  color: var(--text-muted);
+  text-align: center;
+}
+
+.map-placeholder > div {
+  max-width: 300px;
+  padding: 20px;
+}
+
+.map-placeholder span {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 46px;
+}
+
+.details-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.player-country {
+  padding: 16px;
+  border-radius: 12px;
+  background: #bcc6db;
+}
+
+.player-country strong {
+  display: block;
+  margin-top: 8px;
+  font-size: 17px;
+}
+
+.force-stat {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.force-stat strong {
+  color: white;
+}
+
+.notice {
+  padding: 13px;
+  border: 1px solid #51472d;
+  border-radius: 10px;
+  background: #2a261c;
+  color: #e7ce8b;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.full-button {
+  width: 100%;
+}
+
+
+.empty-state {
+  padding: 65px 25px;
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  background: var(--bg-card);
+  text-align: center;
+}
+
+.empty-icon {
+  margin-bottom: 18px;
+  font-size: 48px;
+}
+
+.empty-state h2 {
+  margin: 0 0 12px;
+}
+
+.empty-state p {
+  max-width: 450px;
+  margin: 0 auto 24px;
+  color: var(--text-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.footer {
+  padding: 25px 6%;
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 11px;
+  text-align: center;
+}
+
+@media (max-width: 800px) {
+  .topbar {
+    flex-wrap: wrap;
+    padding: 16px 5%;
+  }
+
+  .navigation {
+    order: 3;
+    width: 100%;
+    overflow-x: auto;
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    padding-top: 55px;
+  }
+
+  .hero-visual {
+    min-height: 320px;
+  }
+
+  .war-room {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 540px) {
+  .hero,
+  .page-width,
+  .content-page {
+    width: 92%;
+  }
+
+  .hero h1 {
+    letter-spacing: -2px;
+  }
+
+  .stats {
+    gap: 22px;
+  }
+
+  .difficulty-list,
+  .country-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .setup-section,
+  .panel {
+    padding: 17px;
+  }
+
+  .floating-note {
+    padding: 10px;
+    font-size: 10px;
+  }
+
+  .world-globe {
+    width: 175px;
+    height: 175px;
+    font-size: 70px;
+  }
+
+  .visual-ring {
+    width: 225px;
+    height: 225px;
+  }
+}
+.hero-visual {
+  overflow: hidden;
+  border-radius: 23px;
+}
+
+.homepage-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 370px;
+  object-fit: cover;
+  border-radius: 23px;
+}
+
+/* Interactive Risk battlefield */
+
+.battlefield-map {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #101b2a;
+  border: 1px solid #34445a;
+}
+
+.battlefield-map svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.map-territory {
+  transition: fill 0.2s ease, opacity 0.2s ease;
+}
+
+.map-territory-playable {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-territory-playable:hover {
+  opacity: 0.78;
+  stroke: #ffffff;
+  stroke-width: 1.5;
+}
+
+.map-territory-playable:focus-visible {
+  stroke: #ffffff;
+  stroke-width: 2.5;
+}
+
+.map-country-label {
+  fill: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  text-shadow: 0 1px 3px #000000;
+}
+
+.map-soldiers {
+  font-size: 10px;
+}
+
+/* Full-screen War Room */
+.war-room-fullscreen {
+  display: block;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+.fullscreen-map-panel {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #34445a;
+  border-radius: 14px;
+  background: #0b1421;
+}
+
+.fullscreen-map-heading {
+  position: absolute;
+  z-index: 3;
+  top: 16px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #f8fafc;
+  text-align: right;
+  pointer-events: none;
+}
+
+.fullscreen-map-heading h2 {
+  margin: 4px 0 0;
+  font-size: 18px;
+}
+
+.fullscreen-map-heading .mode-chip {
+  pointer-events: auto;
+}
+
+/* Make the map occupy the War Room */
+.full-battlefield {
+  position: relative;
+  width: 100%;
+  min-height: 65vh;
+  height: calc(100vh - 170px);
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at center, #1c2c40 0%, #0b1421 75%);
+}
+
+.full-map {
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.full-map svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* Player scoreboard overlay */
+.player-scoreboard {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 16px;
+  width: 300px;
+  max-width: calc(100% - 32px);
+  padding: 15px;
+  color: #f8fafc;
+  background: rgba(10, 19, 32, 0.94);
+  border: 1px solid #425168;
+  border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28);
+  backdrop-filter: blur(8px);
+    display: flex;
+  flex-direction: column;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+}
+
+.scoreboard-title {
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #34445a;
+}
+
+.scoreboard-title h3 {
+  margin: 4px 0 0;
+  font-size: 17px;
+}
+
+
+/* Map territories */
+.map-territory {
+  transition: opacity 0.18s ease, stroke 0.18s ease;
+}
+
+.map-territory-playable {
+  cursor: pointer;
+  outline: none;
+}
+
+.map-territory-playable:hover {
+  opacity: 0.8;
+  stroke: #ffffff;
+  stroke-width: 2;
+}
+
+.map-territory-playable:focus-visible {
+  stroke: #ffffff;
+  stroke-width: 3;
+}
+
+.map-country-label {
+  fill: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  text-shadow: 0 1px 4px #000000;
+}
+
+.map-soldiers {
+  font-size: 12px;
+}
+
+.war-room-only .war-room-fullscreen {
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  margin: 0;
+}
+
+.war-room-only .fullscreen-map-panel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  overflow: hidden;
+  border: none;
+  border-radius: 0;
+}
+
+.war-room-only .fullscreen-map-heading {
+  top: 16px;
+  right: 18px;
+  left: auto;
+  bottom: auto;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.war-room-only .full-battlefield {
+  position: relative;
+  width: 100%;
+  height: 100dvh;
+  min-height: 480px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+
+/* Remove page spacing around the map */
+body:has(.war-room-only) {
+  margin: 0;
+}
+
+#root:has(.war-room-only) {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* White, readable commentary */
+.war-room-only .battle-commentary .commentary-latest,
+.war-room-only .battle-commentary .commentary-history,
+.war-room-only .battle-commentary .commentary-history p,
+.war-room-only .battle-commentary .commentary-bullet {
+  color: #ffffff !important;
+  text-shadow: 0 2px 5px #000000 !important;
+}
+
+
+
+
+.winner-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(8, 12, 20, 0.78);
+  backdrop-filter: blur(6px);
+}
+
+.winner-message {
+  width: min(560px, 100%);
+  padding: 36px 24px;
+  text-align: center;
+  color: #ffffff;
+  background: #151c2b;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.4);
+}
+
+.winner-message h1 {
+  margin: 16px 0;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+}
+
+.winner-message p {
+  margin-bottom: 24px;
+  color: #d1d5db;
+}
+
+.floating-game-controls {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  width: max-content;
+  max-width: calc(100vw - 24px);
+  padding: 12px 16px;
+
+  background: rgba(5, 15, 38, 0.96);
+  border: 1px solid #33466d;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+
+
+/* Floating controls — bottom center of battlefield */
+.war-room-only .floating-game-controls {
+  position: absolute !important;
+  left: 50% !important;
+  right: auto !important;
+  bottom: 20px !important;
+  top: auto !important;
+  transform: translateX(-50%) !important;
+
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  width: max-content;
+  max-width: calc(100% - 20px);
+  padding: 10px 12px;
+  box-sizing: border-box;
+
+  z-index: 1000;
+  border-radius: 10px;
+}
+
+/* Keep original button styling */
+.floating-game-controls button {
+  min-height: 48px;
+  padding: 0 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.floating-roll-button {
+  color: #ffd5d5;
+  background: #45202d;
+  border: 1px solid #92394d;
+}
+
+.floating-skip-button {
+  color: #d5e3ff;
+  background: #172b50;
+  border: 1px solid #34558e;
+}
+
+.floating-end-button {
+  color: #b8ffe0;
+  background: #103d38;
+  border: 1px solid #217a68;
+}
+
+.floating-game-controls button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .war-room-only .floating-game-controls {
+    bottom: 10px !important;
+    gap: 5px;
+    padding: 7px;
+  }
+
+  .floating-game-controls button {
+    min-height: 42px;
+    padding: 0 8px;
+    font-size: 12px;
+  }
+}
+
+.floating-end-attack-button:hover:not(:disabled) {
+  background: #d94343;
+}
+
+.floating-end-attack-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.dice-outcome-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: rgba(3, 7, 20, 0.45);
+}
+
+.dice-outcome-popup {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  max-width: 95vw;
+  padding: 22px 28px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  background: rgba(8, 15, 39, 0.97);
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(12px);
+  animation: dice-popup-in 0.25s ease-out;
+}
+
+.dice-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.dice-side h3 {
+  margin: 0;
+  font-size: 14px;
+  letter-spacing: 3px;
+}
+
+.attacker-side h3 {
+  color: #ff7078;
+}
+
+.defender-side h3 {
+  color: #79ff9a;
+}
+
+.dice-values {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.dice-value {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  border: 2px solid;
+  border-radius: 12px;
+  background: #0f1930;
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.attacker-side .dice-value {
+  color: #ff777e;
+  border-color: #e83e50;
+}
+
+.defender-side .dice-value {
+  color: #78ff98;
+  border-color: #27bb6b;
+}
+
+.dice-close-button {
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #64748b;
+  border-radius: 50%;
+  background: #17213a;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+@keyframes dice-popup-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@media (max-width: 480px) {
+  .dice-outcome-popup {
+    gap: 12px;
+    padding: 18px 12px;
+  }
+
+  .dice-value {
+    width: 38px;
+    height: 38px;
+    font-size: 20px;
+  }
+
+  .dice-side h3 {
+    font-size: 11px;
+    letter-spacing: 1px;
+  }
+
+  .dice-values {
+    gap: 4px;
+  }
+}
+
+/* Hide commentary heading */
+.war-room-only .battle-commentary .commentary-heading {
+  display: none !important;
+}
+/* One shared scrolling area for all commentary */
+.war-room-only .commentary-content {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-right: 7px;
+
+  scrollbar-width: thin;
+  scrollbar-color: #49658e transparent;
+}
+/* Compact latest commentary message */
+.war-room-only .battle-commentary .commentary-latest {
+  flex: 0 0 auto !important;
+  height: auto !important;
+   max-height: none;
+  overflow: visible;
+
+  margin: 0 !important;
+  padding: 6px 0 10px !important;
+
+  color: #f1f5f9 !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+
+  border-bottom: 1px solid #243653;
+}
+
+/* Scrollable message history */
+.war-room-only .battle-commentary .commentary-history {
+  flex: 0 0 auto;
+  min-height: 0;
+  max-height: none;
+  margin: 0 !important;
+  overflow: visible !important;
+}
+
+.war-room-only .battle-commentary .commentary-history p {
+  margin: 0 !important;
+  padding: 8px 0 !important;
+
+  color: #b8c9e2 !important;
+  font-size: 12px !important;
+  line-height: 1.4;
+  text-align: left !important;
+  text-shadow: none !important;
+
+  overflow-wrap: anywhere;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+}
+
+.war-room-only .battle-commentary .commentary-bullet {
+  margin-right: 6px;
+  color: #7da8e8 !important;
+  text-shadow: none !important;
+}
+
+/* Fast Forward button - bottom right of battlefield */
+.floating-fast-forward-container {
+  position: absolute !important;
+  right: 20px !important;
+  bottom: 20px !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  z-index: 1000;
+}
+
+.floating-fast-forward-button {
+  min-height: 48px;
+  padding: 0 14px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #fff0b3;
+  background: #493b13;
+  border: 1px solid #a88a32;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.floating-fast-forward-button:hover {
+  filter: brightness(1.2);
+}
+
+@media (max-width: 600px) {
+  .floating-fast-forward-button {
+    min-height: 42px;
+    padding: 0 8px;
+    font-size: 11px;
+  }
+}
+
+.save-game-controls {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding: 12px 20px;
+  position: relative;
+  z-index: 20;
+}
+
+.save-game-button,
+.save-exit-button {
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.save-game-button {
+  background: #173b55;
+  color: white;
+}
+
+.save-exit-button {
+  background: #a52a2a;
+  color: white;
+}
+
+.save-game-button:hover,
+.save-exit-button:hover {
+  opacity: 0.85;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 600px) {
+  .save-game-controls {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+/* =================================
+   WAR SESSIONS SCREEN
+================================= */
+
+.saved-games-page {
+  padding-top: 40px;
+  padding-bottom: 60px;
+}
+
+.saved-games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 22px;
+  margin-top: 35px;
+}
+
+.saved-game-card {
+  padding: 24px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  background: #111b2e;
+  color: white;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.saved-game-card:hover {
+  transform: translateY(-4px);
+  border-color: #d5a64a;
+}
+
+.saved-game-card-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.saved-game-round {
+  font-size: 12px;
+  color: #f0b84b;
+  font-weight: bold;
+}
+
+.saved-game-card h2 {
+  margin: 20px 0 8px;
+}
+
+.saved-game-card p {
+  color: #b7c1d1;
+}
+
+.saved-game-details {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 22px 0;
+  font-size: 13px;
+  color: #c5cede;
+}
+
+.saved-game-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.empty-saved-games {
+  margin-top: 35px;
+  padding: 35px;
+  border-radius: 14px;
+  background: #111b2e;
+  color: white;
+  text-align: center;
+}
+
+.soldier-movement-panel {
+   position: fixed !important;
+  z-index: 1100;
+  right: 20px !important;
+  bottom: 90px !important;
+  left: auto !important;
+  top: auto !important;
+  transform: none !important;
+  
+  width: 340px;
+  max-width: calc(100% - 40px);
+  box-sizing: border-box;
+  padding: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  background: rgba(7, 18, 39, 0.97);
+  border: 1px solid #425168;
+  border-radius: 14px;
+  color: #f8fafc;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.45);
+}
+
+.soldier-movement-panel h3 {
+  margin: 0 0 8px;
+  font-size: 21px;
+}
+
+.soldier-movement-panel p {
+  margin: 0;
+  font-size: 13px;
+  color: #cbd5e1;
+}
+
+.soldier-movement-panel label {
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 5px;
+}
+
+.soldier-movement-panel select,
+.soldier-movement-panel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+  border-radius: 7px;
+  border: 1px solid #475569;
+  background: #14243b;
+  color: white;
+  font-size: 14px;
+}
+
+.soldier-movement-panel button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.soldier-movement-panel button:first-of-type {
+  background: #16a085;
+  color: white;
+}
+
+.soldier-movement-panel button:last-of-type {
+  background: #334155;
+  color: white;
+}
+
+.soldier-movement-panel button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .soldier-movement-panel {
+    width: calc(100% - 24px);
+    padding: 16px;
+  }
+}
+
+/* Container positions both independent panels */
+.war-room-sidebar {
+  position: absolute;
+  top: 16px;
+  bottom: 16px;
+  left: 16px;
+  z-index: 10;
+
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 10px;
+
+  width: clamp(190px, 25vw, 300px);
+  max-height: calc(100% - 32px);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Players scoreboard */
+.war-room-sidebar .player-scoreboard {
+  position: relative !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+
+  width: 100%;
+  height: auto;
+  max-height: none;
+  overflow: visible;
+  box-sizing: border-box;
+}
+
+
+/* Battle Commentary underneath Players */
+.war-room-only .fullscreen-map-panel .battle-commentary {
+  position: relative !important;
+top: -1px !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+
+  z-index: 10 !important;
+  display: flex !important;
+  flex-direction: column;
+
+  width: 100%;
+height: auto;
+min-height: 0;
+max-height: none;
+flex: 1 1 auto;
+  box-sizing: border-box;
+  overflow: hidden;
+
+  padding: 14px !important;
+  margin: 0 !important;
+
+  color: #dbeafe !important;
+  text-align: left !important;
+  background: rgba(8, 26, 54, 0.97) !important;
+  border: 1px solid rgba(7, 37, 81, 0.4) !important;
+  border-radius: 10px !important;
+
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+}
+
+/* Separate floating Fortify allocation box */
+.war-room-only .fortify-panel {
+  position: absolute !important;
+  z-index: 1100;
+
+  right: 20px !important;
+  bottom: 90px !important;
+  left: auto !important;
+  top: auto !important;
+
+  width: 340px;
+  max-width: calc(100% - 40px);
+  box-sizing: border-box;
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  padding: 20px;
+
+  background: rgba(5, 15, 38, 0.97);
+  border: 1px solid #33466d;
+  border-radius: 12px;
+
+  color: #f8fafc;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(12px);
+}
+
+.war-room-only .fortify-panel h3 {
+  margin: 0;
+  font-size: 19px;
+}
+
+.war-room-only .fortify-panel p {
+  margin: 0;
+  color: #cbd5e1;
+  font-size: 13px;
+}
+
+.war-room-only .fortify-panel label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.war-room-only .fortify-panel select,
+.war-room-only .fortify-panel input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 11px;
+
+  border: 1px solid #475569;
+  border-radius: 7px;
+
+  background: #14243b;
+  color: white;
+  font-size: 14px;
+}
+
+.war-room-only .fortify-panel button {
+  width: 100%;
+  padding: 12px;
+
+  border: 1px solid #34558e;
+  border-radius: 8px;
+
+  background: #173b68;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.war-room-only .fortify-panel button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Mobile positioning */
+@media (max-width: 600px) {
+  .war-room-only .fortify-panel {
+    right: 12px !important;
+    bottom: 75px !important;
+    width: 300px;
+    max-width: calc(100% - 24px);
+  }
+}
+
+.home-menu-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.home-menu-trigger:hover {
+  background: transparent;
+  color: #eeeaea;
+  transform: scale(1.08);
+}
+
+/* War Room Home dropdown positioning */
+.home-menu-container {
+  position: absolute;
+  left: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2000;
+}
+
+.home-dropdown {
+  position: absolute;
+  top: calc(100% + 12px);
+  left: 0;
+  width: 190px;
+  padding: 8px;
+  background: #111c30;
+  border: 1px solid #34445a;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.home-dropdown button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 7px;
+  background: transparent;
+  color: white;
+  text-align: left;
+  cursor: pointer;
+}
+
+.home-dropdown button:hover {
+  background: #263449;
+  color: #ff8790;
+}
+
+.ai-thinking-indicator {
+position: absolute !important;
+top: 88% !important;
+left: 50% !important;
+right: auto !important;
+bottom: auto !important;
+transform: translateX(-50%) !important;
+  z-index: 100;
+
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  background: transparent;
+  border: none;
+  box-shadow: none;
+
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.ai-thinking-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #38a570;
+  animation: aiThinkingPulse 1s infinite ease-in-out;
+}
+
+@keyframes aiThinkingPulse {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.2);
+  }
+}
+
+/* Keep Home icon beside the RISK logo */
+.game-brand-group {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.game-brand-group .home-menu-container {
+  position: relative;
+  left: auto;
+  top: auto;
+  transform: none;
+  flex: 0 0 auto;
+}
+
+/* Save Game button in the War Room header */
+.header-save-game-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-left: auto;
+  flex: 0 0 auto;
+  position: relative;
+  z-index: 20;
+}
+
+.header-save-game-controls .save-game-button {
+  padding: 10px 14px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Compact header button on mobile */
+@media (max-width: 600px) {
+  .topbar:has(.game-brand-group) {
+    gap: 10px;
+    padding: 12px 4%;
+    flex-wrap: nowrap;
+  }
+
+  .header-save-game-controls .save-game-button {
+    padding: 8px 9px;
+    font-size: 10px;
+  }
+}
+/* Compact commentary text on mobile */
+@media (max-width: 600px) {
+  .war-room-only .battle-commentary .commentary-latest,
+  .war-room-only .battle-commentary .commentary-history p {
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+  }
+
+
+  .war-room-only .battle-commentary .commentary-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-latest,
+  .war-room-only .battle-commentary .commentary-history p {
+    font-size: 10px !important;
+    line-height: 1.3 !important;
+  }
+}
+
+/* Mobile War Room layout */
+@media (max-width: 600px) {
+
+  /* Create separate rows for information panels and map */
+  .war-room-only .full-battlefield {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+    height: calc(100dvh - 120px) !important;
+    min-height: 400px !important;
+    overflow: hidden !important;
+  }
+
+  /* Information area above the map */
+  .war-room-only .full-battlefield > .war-room-sidebar {
+    position: relative !important;
+    top: auto !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-rows: auto auto;
+    align-items: stretch;
+    gap: 8px;
+
+    width: 100% !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    padding: 8px 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* Round indicator */
+  .war-room-only .war-room-sidebar .round-display {
+    grid-column: 1;
+    grid-row: 1;
+    margin: 0 0 4px !important;
+  }
+
+  /* Scoreboard */
+  .war-room-only .war-room-sidebar .player-scoreboard {
+    grid-column: 1;
+    grid-row: 2;
+    position: relative !important;
+    top: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    min-width: 0;
+    box-sizing: border-box;
+  }
+
+  /* Commentary */
+  .war-room-only .war-room-sidebar .battle-commentary {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none !important;
+    margin: 24px 0 0 !important;
+    padding: 8px !important;
+    box-sizing: border-box;
+    overflow: hidden !important;
+  }
+
+  /* Allow commentary messages to scroll */
+  .war-room-only .battle-commentary .commentary-content {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-history {
+    max-height: none !important;
+    overflow-y: auto !important;
+  }
+
+  /* Map gets the remaining space */
+  .war-room-only .full-battlefield > .full-map {
+    grid-column: 1;
+    grid-row: 2;
+
+    position: relative !important;
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+
+  /* Fit the entire map inside the available space */
+  .war-room-only .full-map svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+}
+
+/* =========================================================
+   RISK WAR ROOM — LAPTOP AND STANDARD DESKTOP
+   801px – 1439px
+========================================================= */
+
+@media (min-width: 801px) and (max-width: 1439px) {
+
+  /* Fit the application to the screen */
+  body:has(.war-room-only) {
+    height: 100dvh;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  #root:has(.war-room-only) {
+    width: 100%;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) > .topbar {
+    flex: 0 0 auto;
+  }
+
+  .app:has(.war-room-only) > main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) > .footer {
+    flex: 0 0 auto;
+    padding: 8px 20px;
+    font-size: 10px;
+  }
+
+  /* War Room fills the available space */
+  .war-room-only {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    width: 100%;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .war-room-only .war-room-fullscreen {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    margin: 0;
+  }
+
+  .war-room-only .fullscreen-map-panel {
+    position: relative;
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  /* Separate information panels from the world map */
+  .war-room-only .full-battlefield {
+    --sidebar-width: clamp(205px, 18vw, 245px);
+
+    display: grid;
+    grid-template-columns: var(--sidebar-width) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    gap: 12px;
+
+    position: relative;
+    flex: 1 1 auto;
+    width: 100%;
+    height: auto !important;
+    min-height: 0 !important;
+
+    padding: 12px;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* Information column */
+  .war-room-only .full-battlefield > .war-room-sidebar {
+    position: relative !important;
+    grid-column: 1;
+    grid-row: 1;
+
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+
+    width: 100% !important;
+    height: 100%;
+    max-width: none !important;
+    max-height: none !important;
+    min-height: 0;
+
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* ROUND indicator */
+  .war-room-only .war-room-sidebar .round-display {
+    position: relative !important;
+    top: auto !important;
+
+    display: flex !important;
+    align-items: center;
+    justify-content: flex-start;
+
+    width: 100% !important;
+    min-height: 24px;
+    flex: 0 0 auto;
+
+    margin: 0 0 3px !important;
+    padding: 3px 2px !important;
+
+    color: #e9c9a9 !important;
+    font-size: 12px !important;
+    font-weight: 900 !important;
+    letter-spacing: 2px !important;
+  }
+
+  /* Scoreboard */
+  .war-room-only .war-room-sidebar .player-scoreboard {
+    position: relative !important;
+    top: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+
+    width: 100% !important;
+    max-width: none !important;
+    max-height: 48%;
+    min-height: 0;
+
+    flex: 0 1 auto;
+    padding: 10px !important;
+
+    box-sizing: border-box;
+    overflow-y: auto !important;
+    overflow-x: hidden !important;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-title {
+    margin-bottom: 5px !important;
+    padding-bottom: 6px !important;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-title h3 {
+    font-size: 14px;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-player {
+    padding: 6px 2px !important;
+    margin: 2px 0;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-player-name {
+    gap: 6px;
+    font-size: 10px;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-stats {
+    gap: 7px;
+    margin: 4px 0 0 15px;
+    font-size: 10px;
+  }
+
+  /* Commentary gets remaining sidebar space */
+  .war-room-only .war-room-sidebar .battle-commentary {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    transform: none !important;
+
+    display: flex !important;
+    flex-direction: column;
+
+    width: 100% !important;
+    height: auto !important;
+    min-height: 110px !important;
+    max-height: none !important;
+
+    flex: 1 1 0;
+    margin: 0 !important;
+    padding: 10px !important;
+
+    box-sizing: border-box;
+    overflow: hidden !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+  }
+
+  .war-room-only .battle-commentary .commentary-history {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  /* Map occupies its own column */
+  .war-room-only .full-battlefield > .full-map {
+    position: relative !important;
+    grid-column: 2;
+    grid-row: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .war-room-only .full-map svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  /* Battlefield heading */
+  .war-room-only .fullscreen-map-heading {
+    top: 12px;
+    right: 22px;
+    z-index: 5;
+  }
+
+  /* Floating game controls */
+  .war-room-only .floating-game-controls {
+    bottom: 12px !important;
+    gap: 8px;
+    padding: 9px 12px;
+    max-width: calc(100% - 24px);
+    z-index: 1000;
+  }
+
+  .war-room-only .floating-game-controls button {
+    min-height: 42px;
+    padding: 0 13px;
+    font-size: 12px;
+  }
+
+  /* Fast Forward button */
+  .war-room-only .floating-fast-forward-container {
+    right: 14px !important;
+    bottom: 14px !important;
+  }
+
+  /* AI indicator */
+  .war-room-only .ai-thinking-indicator {
+    top: auto !important;
+    bottom: 70px !important;
+  }
+}
+
+/* =========================================================
+   SMALL LAPTOPS
+   801px – 1023px
+========================================================= */
+
+@media (min-width: 801px) and (max-width: 1023px) {
+
+  .war-room-only .full-battlefield {
+    --sidebar-width: 225px;
+    gap: 9px;
+    padding: 9px;
+  }
+
+  .war-room-only .war-room-sidebar {
+    gap: 6px;
+  }
+
+  .war-room-only .player-scoreboard {
+    padding: 8px !important;
+    max-height: 53%;
+  }
+
+  .war-room-only .player-scoreboard .scoreboard-player {
+    padding: 5px 1px !important;
+  }
+
+  .war-room-only .battle-commentary {
+    padding: 8px !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-latest {
+    font-size: 11px !important;
+    line-height: 1.35 !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-history p {
+    font-size: 10px !important;
+    line-height: 1.35 !important;
+    padding: 5px 0 !important;
+  }
+
+  .war-room-only .floating-game-controls {
+    gap: 5px;
+    padding: 7px;
+  }
+
+  .war-room-only .floating-game-controls button {
+    min-height: 38px;
+    padding: 0 8px;
+    font-size: 10px;
+  }
+}
+
+/* =========================================================
+   STANDARD LAPTOPS AND DESKTOPS
+   1024px – 1439px
+========================================================= */
+
+@media (min-width: 1024px) and (max-width: 1439px) {
+
+  .war-room-only .full-battlefield {
+    --sidebar-width: 245px;
+    gap: 13px;
+    padding: 13px;
+  }
+
+  .war-room-only .player-scoreboard {
+    padding: 12px !important;
+  }
+
+  .war-room-only .battle-commentary {
+    padding: 12px !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-latest {
+    font-size: 12px !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-history p {
+    font-size: 11px !important;
+  }
+
+  .war-room-only .floating-game-controls button {
+    min-height: 44px;
+    padding: 0 14px;
+    font-size: 12px;
+  }
+}
+
+/* =====================================================
+   LARGE DESKTOP / PC MONITORS
+   1440px and above
+===================================================== */
+
+
+/* =====================================================
+   LARGE DESKTOP / PC MONITORS
+   1440px and above
+===================================================== */
+
+@media (min-width: 1440px) {
+
+  /* Fit the PC War Room to the browser viewport */
+  body:has(.war-room-only) {
+    height: 100dvh;
+    margin: 0;
+    overflow: hidden;
+  }
+
+  #root:has(.war-room-only) {
+    width: 100%;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) > .topbar {
+    flex: 0 0 auto;
+  }
+
+  .app:has(.war-room-only) > main {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .app:has(.war-room-only) > .footer {
+    flex: 0 0 auto;
+  }
+
+  /* Battlefield fills the available area */
+  .war-room-only {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .war-room-only .war-room-fullscreen {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    height: 100%;
+  }
+
+  .war-room-only .fullscreen-map-panel {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+    min-height: 0;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .war-room-only .full-battlefield {
+    flex: 1 1 auto;
+    height: auto !important;
+    min-height: 0 !important;
+    max-height: none;
+  }
+
+  /* Preserve original sidebar position and width */
+  .war-room-only .war-room-sidebar {
+    position: absolute;
+    left: 22px;
+    top: 20px;
+    bottom: 20px;
+
+    width: clamp(290px, 19vw, 340px);
+    max-height: calc(100% - 40px);
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+
+    min-height: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* ROUND indicator */
+  .war-room-only .war-room-sidebar .round-display {
+    flex: 0 0 auto;
+  }
+
+ /* Compact scoreboard - display all players without a scrollbar */
+.war-room-only .war-room-sidebar .player-scoreboard {
+  position: relative !important;
+  top: 0 !important;
+  left: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+
+  width: 100%;
+  height: auto;
+  flex: 0 0 auto;
+  max-height: none;
+  min-height: 0;
+
+  padding: 7px !important;
+  box-sizing: border-box;
+  overflow: visible !important;
+}
+
+/* Reduce wasted space above player rows */
+.war-room-only .player-scoreboard .scoreboard-title {
+  margin-bottom: 4px !important;
+  padding-bottom: 5px !important;
+}
+
+.war-room-only .scoreboard-title h3 {
+  margin: 2px 0 0;
+  font-size: 16px;
+}
+
+/* Compact player rows */
+.war-room-only .player-scoreboard .scoreboard-player {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 3px 7px;
+
+  padding: 4px 3px !important;
+  margin: 0 !important;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.war-room-only .player-scoreboard .scoreboard-player-active {
+  padding: 5px !important;
+  margin: 2px 0 !important;
+}
+
+/* Player names */
+.war-room-only .player-scoreboard .scoreboard-player-name {
+  grid-column: 1;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  font-size: 11px;
+  line-height: 1.2;
+}
+
+.war-room-only .player-scoreboard .scoreboard-player-name > span:last-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Player statistics */
+.war-room-only .player-scoreboard .scoreboard-stats {
+  grid-column: 2;
+  display: flex !important;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 7px !important;
+  margin: 0 !important;
+  font-size: 10px !important;
+  white-space: nowrap;
+}
+
+/* Eliminated player messages */
+.war-room-only .player-scoreboard .scoreboard-eliminated {
+  grid-column: 1 / -1;
+  margin: 0 0 0 17px !important;
+  font-size: 10px !important;
+  line-height: 1.2 !important;
+  overflow-wrap: anywhere;
+}
+
+/* Countries and soldiers key */
+.war-room-only .player-scoreboard .scoreboard-key {
+  margin-top: 4px;
+  padding: 5px 0 2px;
+  font-size: 9px;
+}
+
+  /* Commentary uses all remaining sidebar space */
+.war-room-only .war-room-sidebar .battle-commentary {
+  position: relative !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
+  transform: none !important;
+
+  display: flex !important;
+  flex-direction: column;
+
+  width: 100% !important;
+  height: auto !important;
+  flex: 1 1 0;
+  min-height: 100px;
+  max-height: none;
+
+  margin: 0 !important;
+  padding: 9px !important;
+
+  box-sizing: border-box;
+  overflow: hidden !important;
+}
+
+/* Commentary heading */
+.war-room-only .battle-commentary h3 {
+  flex: 0 0 auto;
+  margin: 0 0 5px !important;
+  font-size: 15px !important;
+}
+
+/* Use the entire available commentary area */
+.war-room-only .battle-commentary .commentary-content {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+
+  scrollbar-width: none;
+}
+
+/* Hide the visible scrollbar while retaining scrolling */
+.war-room-only .battle-commentary .commentary-content::-webkit-scrollbar {
+  display: none;
+}
+
+.war-room-only .battle-commentary .commentary-latest {
+  padding: 3px 0 5px !important;
+  margin: 0 !important;
+  font-size: 12px !important;
+  line-height: 1.35 !important;
+}
+
+.war-room-only .battle-commentary .commentary-history {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+.war-room-only .battle-commentary .commentary-history p {
+  padding: 4px 0 !important;
+  margin: 0 !important;
+  font-size: 11px !important;
+  line-height: 1.35 !important;
+}
+
+  /* Scroll commentary inside its own panel */
+  .war-room-only .battle-commentary .commentary-content {
+    display: flex;
+    flex: 1 1 auto;
+    flex-direction: column;
+
+    min-height: 0;
+    overflow-y: auto !important;
+    overflow-x: hidden;
+  }
+
+  .war-room-only .battle-commentary .commentary-latest {
+    padding: 4px 0 7px !important;
+    font-size: 14px !important;
+    line-height: 1.5 !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-history {
+    max-height: none !important;
+    overflow: visible !important;
+  }
+
+  .war-room-only .battle-commentary .commentary-history p {
+    padding: 5px 0 !important;
+    font-size: 13px !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Preserve map sizing */
+  .war-room-only .full-map {
+    min-width: 0;
+    min-height: 0;
+    overflow: hidden;
+  }
+
+  .war-room-only .full-map svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+  }
+
+  /* Preserve floating game controls */
+  .war-room-only .floating-game-controls {
+    bottom: 20px !important;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .war-room-only .floating-game-controls button {
+    min-height: 50px;
+    padding: 0 22px;
+    font-size: 15px;
+  }
+
+  /* Fast Forward button */
+  .war-room-only .floating-fast-forward-container {
+    right: 20px !important;
+    bottom: 20px !important;
+  }
+}
+/* Reduce game-control button sizes on mobile */
+@media (max-width: 600px) {
+
+  .floating-game-controls {
+    gap: 4px !important;
+    padding: 5px 6px !important;
+  }
+
+  .floating-game-controls button {
+    min-height: 34px !important;
+    height: 34px !important;
+    padding: 0 7px !important;
+    font-size: 9px !important;
+    border-radius: 7px !important;
+    white-space: nowrap !important;
+  }
+
+}
+

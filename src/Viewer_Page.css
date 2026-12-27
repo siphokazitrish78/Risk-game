@@ -1,0 +1,809 @@
+
+.viewer-page {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 24px;
+  background:
+    radial-gradient(ellipse at center, #172d4c 0%, #091426 55%, #050b15 100%);
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.viewer-content {
+  width: 100%;
+  max-width: 1050px;
+  text-align: center;
+}
+
+.viewer-eyebrow {
+  color: #8ba9d4;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: 700;
+}
+
+.viewer-content > h1 {
+  font-size: clamp(32px, 6vw, 64px);
+  letter-spacing: 2px;
+  margin: 20px 0 35px;
+}
+
+.viewer-battlefield {
+  position: relative;
+  min-height: 390px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid rgba(130, 170, 220, 0.3);
+  border-radius: 18px;
+  background:
+    linear-gradient(rgba(5, 13, 28, 0.35), rgba(5, 13, 28, 0.85)),
+    url("./assets/risk-homepage.jpg") center / cover;
+  box-shadow: 0 20px 70px rgba(0, 0, 0, 0.5);
+}
+
+.viewer-map-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle,
+    rgba(48, 116, 190, 0.25),
+    transparent 65%
+  );
+  animation: viewerGlow 5s ease-in-out infinite alternate;
+}
+
+.viewer-scene {
+  position: relative;
+  z-index: 1;
+  padding: 30px;
+  animation: viewerFade 0.8s ease;
+}
+
+.viewer-scene-label {
+  color: #91b9ec;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.viewer-scene h2 {
+  font-size: clamp(24px, 4vw, 43px);
+  margin: 18px 0 12px;
+}
+
+.viewer-scene p {
+  color: #d0d9e8;
+  font-size: 16px;
+}
+
+.viewer-progress {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.viewer-progress-fill {
+  height: 100%;
+  background: #65a9ff;
+  transition: width 1s linear;
+}
+
+.viewer-time {
+  position: absolute;
+  bottom: 15px;
+  right: 18px;
+  color: white;
+  font-size: 12px;
+}
+
+.viewer-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.viewer-actions button {
+  padding: 14px 24px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  font-weight: 700;
+  transition: 0.2s ease;
+}
+
+.viewer-actions button:hover {
+  transform: translateY(-3px);
+}
+
+.viewer-replay,
+.viewer-login {
+  background: #172943;
+  color: white;
+  border-color: #38516f !important;
+}
+
+.viewer-signup {
+  background: #ffffff;
+  color: #101d31;
+}
+
+@keyframes viewerFade {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes viewerGlow {
+  from {
+    opacity: 0.3;
+    transform: scale(0.9);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@media (max-width: 600px) {
+  .viewer-battlefield {
+    min-height: 320px;
+  }
+
+  .viewer-actions {
+    flex-direction: column;
+  }
+
+  .viewer-actions button {
+    width: 100%;
+  }
+}
+
+/* Cinematic ending */
+.viewer-ending {
+  animation: viewerEndingFade 3s ease-in-out;
+}
+
+.viewer-ending .viewer-map-container {
+  filter: brightness(0.45);
+  transition: filter 0.8s ease;
+}
+
+.viewer-signup-highlight {
+  animation: signupGlow 1s ease-in-out infinite alternate;
+  box-shadow: 0 0 15px rgba(101, 169, 255, 0.8);
+  transform: scale(1.08);
+  border: 2px solid #65a9ff !important;
+}
+
+@keyframes viewerEndingFade {
+  from {
+    filter: brightness(1);
+  }
+  to {
+    filter: brightness(0.7);
+  }
+}
+
+@keyframes signupGlow {
+  from {
+    box-shadow: 0 0 8px rgba(101, 169, 255, 0.4);
+  }
+  to {
+    box-shadow: 0 0 25px rgba(101, 169, 255, 1);
+  }
+}
+
+/* Smooth transition to the account creation buttons */
+.viewer-actions-ending {
+  animation: viewerActionsReveal 1s ease-out both;
+}
+
+.viewer-actions-ending .viewer-signup {
+  animation: signupGlow 1s ease-in-out infinite alternate;
+}
+
+@keyframes viewerActionsReveal {
+  from {
+    opacity: 0.4;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+/* =========================================
+   VIEWER PAGE — FIT EVERYTHING ON ONE SCREEN
+========================================= */
+
+/* Make the application use the available viewport */
+body:has(.viewer-page) {
+  height: 100dvh;
+  margin: 0;
+  overflow: hidden;
+}
+
+#root:has(.viewer-page) {
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+.app:has(.viewer-page) {
+  display: flex;
+  flex-direction: column;
+  height: 100dvh;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Allow the viewer to use the space between header and footer */
+.app:has(.viewer-page) > main {
+  display: flex;
+  flex: 1 1 auto;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+
+/* Main viewer area */
+.viewer-page {
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 16px 24px;
+  overflow: hidden;
+}
+
+/* Keep all viewer content together */
+.viewer-content {
+  width: 100%;
+  max-width: 1050px;
+  max-height: 100%;
+  margin: auto;
+}
+
+/* Reduce heading spacing */
+.viewer-content > h1 {
+  font-size: clamp(26px, 4.5vw, 48px);
+  margin: 10px 0 16px;
+}
+
+/* Resize the preview to available screen height */
+.viewer-battlefield {
+  height: clamp(200px, 48vh, 420px);
+  min-height: 0;
+  flex-shrink: 1;
+}
+
+/* Smaller action buttons */
+.viewer-actions {
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: nowrap;
+}
+
+.viewer-actions button {
+  padding: 11px 20px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+/* Keep the footer visible */
+.app:has(.viewer-page) > .footer {
+  flex: 0 0 auto;
+  padding: 10px 20px;
+}
+
+/* =========================================
+   SMALL SCREENS
+========================================= */
+
+@media (max-width: 600px) {
+
+  .viewer-page {
+    padding: 10px 12px;
+  }
+
+  .viewer-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .viewer-content > h1 {
+    font-size: clamp(23px, 7vw, 34px);
+    letter-spacing: 1px;
+    margin: 8px 0 12px;
+  }
+
+  .viewer-battlefield {
+    height: clamp(180px, 36vh, 300px);
+    min-height: 0;
+    border-radius: 12px;
+  }
+
+  .viewer-scene {
+    padding: 12px;
+  }
+
+  .viewer-scene h2 {
+    font-size: 23px;
+    margin: 10px 0;
+  }
+
+  .viewer-scene p {
+    font-size: 12px;
+  }
+
+  .viewer-actions {
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .viewer-actions button {
+    flex: 1 1 0;
+    width: auto;
+    min-width: 0;
+    padding: 10px 4px;
+    font-size: 10px;
+  }
+
+  .viewer-time {
+    right: 10px;
+    bottom: 10px;
+    font-size: 10px;
+  }
+
+  .app:has(.viewer-page) > .footer {
+    padding: 7px 10px;
+    font-size: 9px;
+  }
+}
+
+/* Extra-small phones */
+@media (max-width: 360px) {
+  .viewer-battlefield {
+    height: 30vh;
+    min-height: 160px;
+  }
+
+  .viewer-actions button {
+    font-size: 9px;
+    padding: 9px 2px;
+  }
+}
+
+/* Short screens, including small laptops */
+@media (max-height: 650px) {
+  .viewer-page {
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+
+  .viewer-content > h1 {
+    margin: 6px 0 10px;
+  }
+
+  .viewer-battlefield {
+    height: 38vh;
+    min-height: 170px;
+  }
+
+  .viewer-actions {
+    margin-top: 10px;
+  }
+}
+/* =========================================
+   VIEWER RESPONSIVE LAYOUTS
+========================================= */
+
+.viewer-page {
+  width: 100%;
+  height: 100dvh !important;
+  min-height: 0 !important;
+  box-sizing: border-box;
+  padding: 16px 20px !important;
+  overflow: hidden;
+}
+
+.viewer-content {
+  width: 100%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.viewer-content > h1 {
+  font-size: clamp(28px, 4.5vw, 60px);
+  margin: 12px 0 20px;
+}
+
+.viewer-battlefield {
+  width: 100%;
+  height: 45vh;
+  min-height: 0 !important;
+}
+
+.viewer-actions {
+  display: flex;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.viewer-actions button {
+  flex: 0 1 auto;
+  white-space: nowrap;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+
+  .viewer-page {
+    padding: 10px 12px !important;
+  }
+
+  .viewer-eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+
+  .viewer-content > h1 {
+    font-size: clamp(23px, 7vw, 34px);
+    line-height: 1.1;
+    margin: 8px 0 12px;
+  }
+
+  .viewer-battlefield {
+    height: 38vh;
+    min-height: 180px !important;
+    max-height: 300px;
+  }
+
+  .viewer-actions {
+    gap: 6px;
+    margin-top: 12px;
+  }
+
+  .viewer-actions button {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 10px 2px;
+    font-size: 9px;
+  }
+}
+
+/* LAPTOP */
+@media (min-width: 601px) and (max-width: 1439px) {
+
+  .viewer-content {
+    max-width: 1050px;
+  }
+
+  .viewer-battlefield {
+    height: 45vh;
+    max-height: 430px;
+  }
+
+  .viewer-actions button {
+    padding: 12px 22px;
+    font-size: 12px;
+  }
+}
+
+/* PC */
+@media (min-width: 1440px) {
+
+  .viewer-content {
+    max-width: 1250px;
+  }
+
+  .viewer-content > h1 {
+    font-size: 64px;
+    margin: 16px 0 26px;
+  }
+
+  .viewer-battlefield {
+    height: 52vh;
+    max-height: 540px;
+  }
+
+  .viewer-actions {
+    gap: 16px;
+    margin-top: 22px;
+  }
+
+  .viewer-actions button {
+    padding: 14px 26px;
+    font-size: 14px;
+  }
+}
+
+/* SHORT SCREENS */
+@media (max-height: 650px) {
+
+  .viewer-content > h1 {
+    margin: 6px 0 10px;
+  }
+
+  .viewer-battlefield {
+    height: 36vh;
+    min-height: 160px !important;
+  }
+
+  .viewer-actions {
+    margin-top: 10px;
+  }
+}
+
+/* =========================================
+   DESKTOP VIEWER PAGE — EXPANDED BATTLEFIELD
+========================================= */
+
+@media (min-width: 901px) {
+
+  /* Move the entire content closer to the top */
+  .viewer-page {
+    min-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+
+    align-items: flex-start;
+
+    padding: 10px 24px 35px;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  /* Keep the viewer content centred */
+  .viewer-content {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+  }
+
+  /* Move the first heading upward */
+  .viewer-eyebrow {
+    display: block;
+    margin: 0 0 10px;
+    line-height: 1.2;
+  }
+
+  /* Move the main heading upward and closer to the preview */
+  .viewer-content > h1 {
+    margin: 5px 0 20px;
+    line-height: 1.05;
+  }
+
+  /* Increase the height of the video preview */
+  .viewer-battlefield {
+    height: clamp(460px, 72vh, 760px);
+    min-height: 460px;
+  }
+
+  /* Make the war room fill the expanded preview */
+  .viewer-battlefield > .viewer-war-room {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+  }
+}
+
+/* =========================================
+   MOBILE VIEWER — FULL SCREEN LAYOUT
+========================================= */
+
+@media (max-width: 650px) {
+
+  /* Full phone screen */
+  .viewer-page {
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    min-height: 100dvh;
+
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+
+    padding: 12px;
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+    overflow-y: auto;
+  }
+
+  /* Divide the screen into four vertical sections */
+  .viewer-content {
+    width: 100%;
+    max-width: 400px;
+    min-width: 0;
+
+    height: 100%;
+    min-height: 0;
+
+    margin: 0 auto;
+
+    display: grid;
+
+    grid-template-rows:
+      auto
+      auto
+      minmax(280px, 1fr)
+      auto;
+
+    align-content: stretch;
+    gap: 0;
+
+    box-sizing: border-box;
+  }
+
+  /* First heading */
+  .viewer-eyebrow {
+    display: block;
+    min-width: 0;
+    margin: 0 0 8px;
+
+    font-size: clamp(9px, 2.8vw, 12px);
+    letter-spacing: 2px;
+    line-height: 1.5;
+
+    overflow-wrap: anywhere;
+  }
+
+  /* Main heading */
+  .viewer-content > h1 {
+    width: 100%;
+    max-width: 100%;
+
+    margin: 8px auto 15px;
+
+    font-size: clamp(27px, 8vw, 40px);
+    line-height: 1.08;
+
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+  }
+
+  /* Battlefield occupies ALL remaining screen space */
+  .viewer-battlefield {
+    position: relative;
+
+    grid-row: 3;
+
+    width: 100%;
+    max-width: none;
+
+    height: 100%;
+    min-height: 280px;
+    max-height: none;
+
+    margin: 0;
+
+    aspect-ratio: auto;
+
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  /* War room fills the battlefield */
+  .viewer-battlefield > .viewer-war-room {
+    width: 100%;
+    height: 100%;
+    min-height: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 9px;
+    gap: 10px;
+
+    box-sizing: border-box;
+  }
+
+  /* Commander panel */
+  .viewer-commander-panel {
+    width: 100%;
+    flex: 0 0 auto;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .viewer-commander {
+    padding: 8px;
+    min-width: 0;
+  }
+
+  .viewer-commander strong {
+    font-size: 9px;
+  }
+
+  .viewer-commander span:not(.viewer-commander-dot) {
+    font-size: 9px;
+  }
+
+  /* Map expands inside the battlefield */
+  .viewer-map-container {
+    width: 100%;
+    min-width: 0;
+    min-height: 0;
+
+    flex: 1 1 0;
+    position: relative;
+  }
+
+  .viewer-map-container svg {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: 100%;
+  }
+
+  /* Commentary overlay */
+  .viewer-battle-status {
+    left: 50%;
+    bottom: 10px;
+
+    width: calc(100% - 18px);
+    max-width: none;
+
+    padding: 9px 10px;
+    gap: 8px;
+
+    font-size: 10px;
+    line-height: 1.4;
+  }
+
+  .viewer-ai-announcement {
+    font-size: 13px;
+  }
+
+  /* Buttons occupy the final row */
+  .viewer-actions {
+    grid-row: 4;
+
+    width: 100%;
+    max-width: none;
+
+    margin: 12px 0 0;
+
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .viewer-actions button {
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+
+    padding: 10px 4px;
+    font-size: 10px;
+
+    box-sizing: border-box;
+    white-space: nowrap;
+  }
+
+}

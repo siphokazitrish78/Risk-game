@@ -1,0 +1,59 @@
+/* AI fallback notification */
+.ai-fallback-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 100000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.78);
+  backdrop-filter: blur(6px);
+  padding: 20px;
+}
+
+.ai-fallback-popup {
+  width: 100%;
+  max-width: 460px;
+  padding: 35px;
+  text-align: center;
+  background: #101c2d;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+}
+
+.ai-fallback-icon {
+  font-size: 42px;
+  margin-bottom: 15px;
+}
+
+.ai-fallback-popup h2 {
+  font-size: 22px;
+  letter-spacing: 1.5px;
+  margin-bottom: 18px;
+  color: #f0b44d;
+}
+
+.ai-fallback-popup p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #cbd5e1;
+  margin-bottom: 14px;
+}
+
+.ai-fallback-popup button {
+  margin-top: 15px;
+  padding: 13px 25px;
+  border: none;
+  border-radius: 7px;
+  background: #f0b44d;
+  color: #101c2d;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.ai-fallback-popup button:hover {
+  background: #ffc967;
+}

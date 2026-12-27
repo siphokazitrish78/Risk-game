@@ -1,0 +1,506 @@
+
+/* =========================================
+   VIEWER WAR ROOM
+========================================= */
+
+.viewer-war-room {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 18px;
+  background: rgba(5, 13, 28, 0.88);
+  border: 1px solid rgba(130, 170, 220, 0.3);
+  border-radius: 14px;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* =========================================
+   COMMANDER PANEL
+========================================= */
+
+.viewer-commander-panel {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.viewer-commander {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  min-width: 0;
+}
+
+.viewer-commander-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  box-shadow: 0 0 10px currentColor;
+}
+
+.viewer-commander div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.viewer-commander strong {
+  color: #ffffff;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.viewer-commander span:not(.viewer-commander-dot) {
+  color: #a9bad0;
+  font-size: 10px;
+}
+
+/* =========================================
+   BATTLEFIELD MAP
+========================================= */
+
+.viewer-map-container {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  flex: 1;
+  min-height: 280px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background:
+    radial-gradient(ellipse, #142c49 0%, #091729 75%);
+
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.viewer-map-container svg {
+  position: relative;
+  z-index: 1;
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: 480px;
+}
+
+.viewer-map-land {
+  fill: #263449;
+  stroke: #52647b;
+  stroke-width: 0.8;
+}
+
+.viewer-map-territory {
+  stroke: #c3d3e8;
+  stroke-width: 2;
+  animation: viewerTerritoryAppear 0.8s ease;
+}
+
+.viewer-country-label {
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.8));
+}
+
+.viewer-country-label > text:first-child {
+  font-size: 19px;
+}
+
+.viewer-soldier-count {
+  fill: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  paint-order: stroke;
+  stroke: #071426;
+  stroke-width: 3px;
+  stroke-linejoin: round;
+}
+
+/* =========================================
+   ATTACK ANIMATIONS
+========================================= */
+
+.viewer-attack-line {
+  stroke: #ffcf5a;
+  stroke-width: 5;
+  stroke-dasharray: 12 8;
+  animation: viewerAttackMove 0.6s linear infinite;
+  filter: drop-shadow(0 0 7px #ffae32);
+}
+
+.viewer-attack-pulse,
+.viewer-defend-pulse {
+  fill: none;
+  stroke-width: 4;
+  animation: viewerBattlePulse 1s ease-in-out infinite;
+}
+
+.viewer-attack-pulse {
+  stroke: #ffcf5a;
+}
+
+.viewer-defend-pulse {
+  stroke: #ff5959;
+}
+
+.viewer-conquest-pulse {
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 5;
+  animation: viewerConquest 1.2s ease-out infinite;
+}
+
+.viewer-moving-soldiers circle {
+  filter: drop-shadow(0 0 7px #ffd166);
+}
+
+/* =========================================
+   AI ANNOUNCEMENT
+========================================= */
+
+.viewer-ai-announcement {
+  fill: #ffffff;
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  animation: viewerAnnouncement 1.5s ease-in-out infinite alternate;
+}
+
+/* =========================================
+   DICE BATTLE DISPLAY
+========================================= */
+
+.viewer-dice-battle {
+  position: absolute;
+  z-index: 5;
+
+  top: 50%;
+  left: 50%;
+
+  width: min(440px, 90%);
+  box-sizing: border-box;
+  padding: 20px;
+
+  transform: translate(-50%, -50%);
+  text-align: center;
+
+  background: rgba(5, 13, 28, 0.96);
+  border: 1px solid rgba(255, 207, 90, 0.65);
+  border-radius: 14px;
+
+  box-shadow: 0 0 35px rgba(0, 0, 0, 0.7);
+
+  animation: viewerDiceAppear 0.4s ease-out;
+}
+
+.viewer-dice-battle h3 {
+  margin: 0 0 18px;
+  color: #ffcf5a;
+  font-size: 16px;
+  letter-spacing: 3px;
+}
+
+.viewer-dice-groups {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.viewer-dice-side > span {
+  display: block;
+  margin-bottom: 12px;
+  color: #cbd5e1;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.viewer-dice-row {
+  display: flex;
+  justify-content: center;
+  gap: 7px;
+}
+
+.viewer-die {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 9px;
+  color: #ffffff;
+  font-size: 21px;
+  font-weight: 900;
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.4);
+
+  animation: viewerDiceRoll 0.7s ease-out both;
+}
+
+.attacker-die {
+  background: linear-gradient(145deg, #438fe5, #164b91);
+  border: 1px solid #82baff;
+}
+
+.defender-die {
+  background: linear-gradient(145deg, #e45c5c, #8f2525);
+  border: 1px solid #ff9c9c;
+}
+
+.viewer-dice-battle > p {
+  margin: 18px 0 0;
+  color: #75e0a7;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+/* =========================================
+   COMMENTARY OVERLAY
+========================================= */
+
+.viewer-battle-status {
+  position: absolute;
+  z-index: 8;
+
+  bottom: 18px;
+  left: 50%;
+
+  width: min(760px, calc(100% - 32px));
+  min-height: 35px;
+  box-sizing: border-box;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 11px;
+
+  padding: 12px 16px;
+
+  transform: translateX(-50%);
+
+  background: rgba(5, 13, 28, 0.92);
+  border: 1px solid rgba(101, 169, 255, 0.5);
+  border-radius: 11px;
+
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  line-height: 1.5;
+  text-align: left;
+
+  box-shadow: 0 6px 22px rgba(0, 0, 0, 0.45);
+
+  backdrop-filter: blur(9px);
+  -webkit-backdrop-filter: blur(9px);
+
+  pointer-events: none;
+
+  animation: commentaryFade 0.5s ease;
+}
+
+.viewer-commentary-indicator {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+
+  border-radius: 50%;
+  background: #65a9ff;
+  box-shadow: 0 0 9px #65a9ff;
+
+  animation: commentaryPulse 1.2s infinite;
+}
+
+/* =========================================
+   ANIMATIONS
+========================================= */
+
+@keyframes viewerAttackMove {
+  to {
+    stroke-dashoffset: -40;
+  }
+}
+
+@keyframes viewerBattlePulse {
+  0%, 100% {
+    r: 25;
+    opacity: 0.5;
+  }
+
+  50% {
+    r: 48;
+    opacity: 1;
+  }
+}
+
+@keyframes viewerConquest {
+  from {
+    r: 15;
+    opacity: 1;
+  }
+
+  to {
+    r: 65;
+    opacity: 0;
+  }
+}
+
+@keyframes viewerTerritoryAppear {
+  from {
+    opacity: 0.3;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes viewerAnnouncement {
+  from {
+    opacity: 0.55;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes viewerDiceAppear {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -40%);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@keyframes viewerDiceRoll {
+  0% {
+    opacity: 0;
+    transform: rotate(180deg) scale(0.3);
+  }
+
+  70% {
+    transform: rotate(-12deg) scale(1.15);
+  }
+
+  100% {
+    opacity: 1;
+    transform: rotate(0) scale(1);
+  }
+}
+
+@keyframes commentaryFade {
+  from {
+    opacity: 0;
+    transform: translate(-50%, 8px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translate(-50%, 0);
+  }
+}
+
+@keyframes commentaryPulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+
+  50% {
+    opacity: 0.4;
+    transform: scale(0.8);
+  }
+}
+
+/* =========================================
+   TABLET AND MOBILE
+========================================= */
+
+@media (max-width: 650px) {
+  .viewer-war-room {
+    padding: 9px;
+  }
+
+  .viewer-commander-panel {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .viewer-commander {
+    padding: 8px;
+  }
+
+  .viewer-commander strong {
+    font-size: 9px;
+  }
+
+  .viewer-commander span:not(.viewer-commander-dot) {
+    font-size: 9px;
+  }
+
+  .viewer-map-container {
+    min-height: 250px;
+  }
+
+  .viewer-ai-announcement {
+    font-size: 13px;
+  }
+
+  .viewer-battle-status {
+    bottom: 9px;
+    width: calc(100% - 18px);
+    padding: 9px 11px;
+    gap: 8px;
+    font-size: 10px;
+    border-radius: 8px;
+  }
+
+  .viewer-commentary-indicator {
+    width: 7px;
+    height: 7px;
+    flex-basis: 7px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE DICE DISPLAY
+========================================= */
+
+@media (max-width: 500px) {
+  .viewer-dice-battle {
+    padding: 13px;
+    width: min(400px, 94%);
+  }
+
+  .viewer-die {
+    width: 32px;
+    height: 32px;
+    font-size: 17px;
+  }
+
+  .viewer-dice-side > span {
+    font-size: 8px;
+  }
+
+  .viewer-dice-battle > p {
+    font-size: 9px;
+  }
+}
