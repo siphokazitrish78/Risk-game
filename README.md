@@ -200,6 +200,46 @@ To generate a production build, run:
 npm run build
 ```
 
+### 7.1 AI Opponent Personalities
+
+Each AI opponent has a distinct personality that influences its strategic decisions, attacking behaviour and defensive approach during gameplay.
+
+**1. Strategic AI**
+
+The Strategic AI focuses on making calculated decisions based on the current battlefield situation. It evaluates territory ownership, available soldiers and potential opportunities before deciding on its next move.
+
+Its approach includes:
+- Analysing the battlefield before attacking.
+- Identifying vulnerable enemy territories.
+- Balancing attacking and defensive strategies.
+- Prioritising moves that provide long-term advantages.
+- Making calculated decisions to expand territory control.
+
+**2. Aggressive AI**
+
+The Aggressive AI adopts an offensive approach, prioritising attacks and territorial expansion. It actively looks for opportunities to weaken opponents and capture their territories.
+
+Its approach includes:
+- Prioritising attacks against enemy territories.
+- Seeking opportunities to eliminate opposing soldiers.
+- Expanding territory ownership through continuous attacks.
+- Targeting vulnerable opponents.
+- Applying pressure to other players through offensive gameplay.
+
+**3. Defensive AI**
+
+The Defensive AI prioritises protecting its territories and maintaining a strong battlefield position. It focuses on minimising losses and strengthening its defences before engaging in attacks.
+
+Its approach includes:
+- Prioritising the protection of owned territories.
+- Maintaining sufficient soldiers for defence.
+- Avoiding unnecessary attacks.
+- Strengthening vulnerable territories.
+- Making cautious decisions to preserve territory ownership.
+
+These three personalities create different opponent behaviours, making each game more dynamic and requiring players to adapt their strategies depending on the AI opponents they face.
+
+
 ## 8. Project Objectives
 
 The main objectives of the project are to:
