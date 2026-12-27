@@ -7,9 +7,9 @@ RISK is a single-player, browser-based strategy game inspired by the classic Ris
 The application is developed using React and Vite, with Firebase integration for authentication, game data storage and leaderboard functionality. AI capabilities are used to enhance the gameplay experience with dynamic battle commentary.
 
 2. Accessing the Deployed Application
-•	The game is hosted on Firebase Hosting and can be accessed through the following link:
-•	Live application: https://riskgame-48.web.app/ 
-•	Users can:
+The game is hosted on Firebase Hosting and can be accessed through the following link:
+Live application: https://riskgame-48.web.app/ 
+Users can:
 2.1.	Open the website using a modern web browser.
 2.2	Access the game's homepage.
 2.3.	Register or sign in.
