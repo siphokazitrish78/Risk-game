@@ -251,11 +251,6 @@ The main objectives of the project are to:
 - Provide an engaging and responsive user experience.
 - Demonstrate the practical application of modern web development technologies.
 
-## 9. Deployment
-
-The application is deployed using Firebase Hosting.
-
-**Live Application:** https://riskgame-48.web.app/
 
 ## 10. Developer Information
 
